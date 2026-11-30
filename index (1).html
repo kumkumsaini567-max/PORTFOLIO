@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumkum | Digital Marketing Portfolio</title>
+  <meta name="description" content="Portfolio of Kumkum, a digital marketing learner working on social media, SEO, content and paid ads.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo" aria-label="Kumkum home">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">Kumkum.</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tools">Tools</a></li>
+      </ul>
+
+      <a href="#contact" class="btn-white">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <span class="hello-tag">Hello There!</span>
+        <h1>I’m <em>Kumkum,</em><br>Aspiring Digital Marketer.</h1>
+        <p class="hero-sub">
+          I’m studying digital marketing and putting it into practice, building social media
+          content, search-friendly pages and small ad campaigns that people actually notice.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-pill">
+            <span class="btn-pill-label">View My Work</span>
+            <span class="btn-pill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            </span>
+          </a>
+          <a href="#contact" class="btn-outline">Hire Me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="blob"></div>
+
+        <!-- Replace this SVG with your photo: <img src="kumkum.png" alt="Kumkum"> -->
+        <div class="avatar" role="img" aria-label="Portrait placeholder for Kumkum">
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 380c0-86 56-132 140-132s140 46 140 132z" fill="#fff"/>
+            <path d="M130 248h60v36c0 16-14 28-30 28s-30-12-30-28z" fill="#f1c9a5"/>
+            <ellipse cx="160" cy="160" rx="64" ry="76" fill="#f6d2b0"/>
+            <path d="M92 150c-6-70 36-110 80-106 52 4 74 52 62 108-10-36-34-58-72-58-30 0-56 18-70 56z" fill="#3a2418"/>
+            <circle cx="138" cy="164" r="5" fill="#3a2418"/>
+            <circle cx="182" cy="164" r="5" fill="#3a2418"/>
+            <path d="M138 198c14 14 30 14 44 0" stroke="#b5533c" stroke-width="5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <!-- Rotating "Hire me" badge -->
+        <a href="#contact" class="hire-badge" aria-label="Hire me">
+          <svg viewBox="0 0 100 100" class="hire-ring" aria-hidden="true">
+            <defs><path id="ring" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+            <text><textPath href="#ring">HIRE ME • HIRE ME • HIRE ME • HIRE ME •</textPath></text>
+          </svg>
+          <span class="hire-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <span class="chip chip-amber">Social Media</span>
+        <span class="chip chip-green">Digital Marketer</span>
+      </div>
+    </section>
+
+    <!-- ============ SKILL STRIP ============ -->
+    <div class="strip" aria-label="Skills I am learning">
+      <div class="strip-track">
+        <span>Social Media</span><i aria-hidden="true">✱</i>
+        <span>SEO</span><i aria-hidden="true">✱</i>
+        <span>Content Marketing</span><i aria-hidden="true">✱</i>
+        <span>Google Ads</span><i aria-hidden="true">✱</i>
+        <span>Email Marketing</span><i aria-hidden="true">✱</i>
+        <span>Analytics</span><i aria-hidden="true">✱</i>
+        <span>Social Media</span><i aria-hidden="true">✱</i>
+        <span>SEO</span><i aria-hidden="true">✱</i>
+        <span>Content Marketing</span><i aria-hidden="true">✱</i>
+        <span>Google Ads</span><i aria-hidden="true">✱</i>
+        <span>Email Marketing</span><i aria-hidden="true">✱</i>
+        <span>Analytics</span><i aria-hidden="true">✱</i>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section container" id="services">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Services</p>
+          <h2><em>What</em> I Can Help With</h2>
+        </div>
+        <a href="#contact" class="btn-pill btn-pill-sm">
+          <span class="btn-pill-label">Work With Me</span>
+          <span class="btn-pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 5h16v10H9l-5 4z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Social Media Marketing</h3>
+          <p>Content ideas, captions and posting calendars for Instagram, LinkedIn and Facebook that fit a brand’s voice.</p>
+          <a href="#projects" class="learn">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="10.5" cy="10.5" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>SEO and Content</h3>
+          <p>Keyword research, blog outlines and on-page fixes that help a website show up when people search.</p>
+          <a href="#projects" class="learn">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Ads and Analytics</h3>
+          <p>Practice campaigns on Google and Meta Ads, with simple reports on reach, clicks and cost per result.</p>
+          <a href="#projects" class="learn">Learn more <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-circle">
+            <div class="avatar avatar-sm" role="img" aria-label="Portrait placeholder for Kumkum">
+              <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 380c0-86 56-132 140-132s140 46 140 132z" fill="#fff"/>
+                <path d="M130 248h60v36c0 16-14 28-30 28s-30-12-30-28z" fill="#f1c9a5"/>
+                <ellipse cx="160" cy="160" rx="64" ry="76" fill="#f6d2b0"/>
+                <path d="M92 150c-6-70 36-110 80-106 52 4 74 52 62 108-10-36-34-58-72-58-30 0-56 18-70 56z" fill="#3a2418"/>
+                <circle cx="138" cy="164" r="5" fill="#3a2418"/>
+                <circle cx="182" cy="164" r="5" fill="#3a2418"/>
+                <path d="M138 198c14 14 30 14 44 0" stroke="#b5533c" stroke-width="5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="tag tag-amber t1">Social Media</span>
+            <span class="tag tag-green t2">SEO</span>
+            <span class="tag tag-amber t3">Content</span>
+            <span class="tag tag-green t4">Google Ads</span>
+            <span class="tag tag-amber t5">Analytics</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow eyebrow-light">About Me</p>
+          <h2>Who is <em>Kumkum?</em></h2>
+          <p class="about-copy">
+            I’m currently doing a digital marketing course, and I learn best by doing. Every module
+            turns into something I can show: a content calendar, a keyword plan, a small ad test.
+            I like the mix of creativity and numbers in this field, and I’m looking for an internship
+            or entry-level role where I can keep growing.
+          </p>
+
+          <!-- Edit these numbers to match your real progress -->
+          <ul class="stats">
+            <li><strong>10+</strong><span>Practice Posts Made</span></li>
+            <li><strong>5+</strong><span>Tools Learned</span></li>
+            <li><strong>3</strong><span>Mini Campaigns</span></li>
+          </ul>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn-pill btn-pill-light">
+              <span class="btn-pill-label">Download CV</span>
+              <span class="btn-pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <span class="signature">Kumkum</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section container" id="projects">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2><em>Practice</em> Work So Far</h2>
+        </div>
+      </div>
+
+      <!-- Replace titles and text with your real course projects -->
+      <div class="cards">
+        <article class="project">
+          <div class="project-cover cover-1" aria-hidden="true">IG</div>
+          <h3>Instagram Content Calendar</h3>
+          <p>A 30 day plan with post themes, captions and hashtags for a small local brand.</p>
+          <span class="project-tag">Social Media</span>
+        </article>
+
+        <article class="project">
+          <div class="project-cover cover-2" aria-hidden="true">SEO</div>
+          <h3>Website SEO Audit</h3>
+          <p>Checked page titles, speed and keywords, then listed the fixes in order of impact.</p>
+          <span class="project-tag">SEO</span>
+        </article>
+
+        <article class="project">
+          <div class="project-cover cover-3" aria-hidden="true">Ads</div>
+          <h3>Google Ads Mock Campaign</h3>
+          <p>Planned audience, budget and ad copy, then reviewed which version would likely win.</p>
+          <span class="project-tag">Paid Ads</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TOOLS ============ -->
+    <section class="section tools container" id="tools">
+      <p class="eyebrow eyebrow-center">My Favorite Tools</p>
+      <h2 class="center"><em>Exploring the Tools</em><br>Behind My Campaigns</h2>
+
+      <ul class="tool-grid">
+        <li><span class="tool-icon">Ga</span><span class="tool-name">Google Analytics</span></li>
+        <li><span class="tool-icon">Ad</span><span class="tool-name">Google Ads</span></li>
+        <li><span class="tool-icon">Mt</span><span class="tool-name">Meta Business Suite</span></li>
+        <li><span class="tool-icon">Cv</span><span class="tool-name">Canva</span></li>
+        <li><span class="tool-icon">Mc</span><span class="tool-name">Mailchimp</span></li>
+        <li><span class="tool-icon">Sr</span><span class="tool-name">SEMrush</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <p class="eyebrow eyebrow-light">Contact</p>
+          <h2>Let’s <em>work together</em></h2>
+          <p>
+            Have an internship, a freelance task or a small campaign in mind?
+            Send me a message and I’ll reply as soon as I can.
+          </p>
+          <!-- Replace with your real email and profile links -->
+          <ul class="contact-links">
+            <li><a href="mailto:yourname@example.com">yourname@example.com</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn-pill btn-pill-light">
+            <span class="btn-pill-label">Send Message</span>
+            <span class="btn-pill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo logo-light" aria-label="Back to top">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">Kumkum.</span>
+      </a>
+      <p>© 2026 Kumkum. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('nav-menu');
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Highlight the nav link of the section in view
+    const links = [...menu.querySelectorAll('a')];
+    const sections = links.map(a => document.querySelector(a.getAttribute('href')));
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(s => s && io.observe(s));
+
+    // Contact form opens the visitor's email app
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = e.target;
+      const body = `${f.message.value}\n\nFrom: ${f.name.value} (${f.email.value})`;
+      window.location.href = 'mailto:yourname@example.com?subject=' +
+        encodeURIComponent('Portfolio message from ' + f.name.value) +
+        '&body=' + encodeURIComponent(body);
+    });
+  </script>
+</body>
+</html>
